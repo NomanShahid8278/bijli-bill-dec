@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+apps/api/uploads/
+*.log
+.DS_Store
+apps/api/train-output/
+.claude/

@@ -1,0 +1,25 @@
+{
+  "name": "bill-decoder",
+  "private": true,
+  "version": "1.0.0",
+  "description": "AI-powered utility bill decoder (KE / LESCO / IESCO) — NestJS + MongoDB + React",
+  "workspaces": [
+    "packages/*",
+    "apps/api",
+    "apps/web"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "concurrently -n api,web -c cyan,magenta \"npm run dev -w apps/api\" \"npm run dev -w apps/web\"",
+    "build": "npm run build -w apps/web && npm run build -w apps/api",
+    "start": "npm run start -w apps/api",
+    "solve": "npm run solve -w apps/api --",
+    "test": "npm run test -w apps/api",
+    "validate": "npm run validate -w apps/api --"
+  },
+  "devDependencies": {
+    "concurrently": "10.1.0"
+  }
+}
